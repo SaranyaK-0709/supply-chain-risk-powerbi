@@ -1,0 +1,13 @@
+part_id,name,category,unit_cost,supplier_id,criticality
+PRT001,T-300 Microcontroller,Chips & Microcontrollers,45.0,SUP001,Critical
+PRT002,S-100 Flash Memory,Chips & Microcontrollers,15.0,SUP002,High
+PRT003,L-5000 Lithium Battery,Power & Batteries,28.5,SUP003,Critical
+PRT004,Solid-State Power Module,Power & Batteries,50.0,SUP004,Critical
+PRT005,Aluminum Unibody Case,Chassis & Metals,35.0,SUP005,Medium
+PRT006,Steel Support Hinges,Chassis & Metals,8.0,SUP006,Low
+PRT007,6.1-inch OLED Display,Displays & Optics,85.0,SUP007,Critical
+PRT008,Camera Lens Module,Displays & Optics,42.0,SUP008,High
+PRT009,8-Layer Motherboard PCB,PCBs,18.0,SUP009,High
+PRT010,Flexible Connection Ribbon,PCBs,4.5,SUP010,Medium
+PRT011,Recycled Retail Carton,Packaging,3.0,SUP011,Low
+PRT012,Eco-Friendly Protective Sleeve,Packaging,1.2,SUP012,Low

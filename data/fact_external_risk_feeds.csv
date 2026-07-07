@@ -1,0 +1,9 @@
+event_date,location,event_type,severity,description
+2023-04-12,South China Sea,Weather,Medium,Tropical storm causes shipping delays across APAC routes.
+2023-10-01,US West Coast Ports,Labor Dispute,High,Port labor strike shuts down ocean cargo terminals for 20 days.
+2024-03-08,Global Semiconductor Sector,Market Supply,Medium,Silicon shortage leads to component price hikes of 3-5%.
+2024-08-12,Taiwan Strait,Weather,High,Typhoon Gaemi forces closures of major shipping lanes and ports.
+2024-11-20,Red Sea,Geopolitical,Critical,Cargo ship diversions around Africa add 10-14 days to EMEA shipments.
+2025-01-15,Panama Canal,Climate Drought,High,"Water levels reduce daily ship crossings, delaying APAC to US East Coast shipping."
+2025-06-01,Vietnam Manufacturing Hubs,Supplier Finance,Medium,Credit crunch at local component factories triggers delivery slowdowns.
+2025-10-18,Germany Industrial Grid,Energy Cost,Medium,Electricity price spike forces temporary shifts in foundry schedules.

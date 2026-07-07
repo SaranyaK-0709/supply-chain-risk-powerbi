@@ -1,0 +1,5 @@
+product_id,name,retail_price,monthly_demand
+PROD_SENTINEL,Sentinel Laptop Pro,1499.0,4500
+PROD_APEX,Apex Phone 15,899.0,12000
+PROD_VELO,Velo Smartwatch,299.0,8000
+PROD_NEXUS,Nexus VR Headset,599.0,3000

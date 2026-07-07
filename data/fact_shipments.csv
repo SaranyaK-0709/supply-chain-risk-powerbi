@@ -1,0 +1,46 @@
+shipment_id,part_id,supplier_id,route_name,transport_mode,ship_date,estimated_delivery_date,status,risk_level,current_latitude,current_longitude,status_notes,shipment_quantity
+SHP1001,PRT009,SUP009,South China Sea - Pacific - LA Port,Ocean,2025-12-27,2026-01-21,On-Time,Low,19.044,25.672,Transit proceeding normally,7748
+SHP1002,PRT010,SUP010,Bangalore - Air - San Francisco,Air,2025-12-14,2025-12-19,On-Time,Low,36.365,-112.31,Transit proceeding normally,1823
+SHP1003,PRT012,SUP012,Sao Paulo - Ocean - Miami Port,Ocean,2026-01-02,2026-01-27,On-Time,Low,-17.596,-50.62,Transit proceeding normally,1433
+SHP1004,PRT005,SUP005,Rotterdam - Atlantic - NY Port,Ocean,2025-12-28,2026-01-22,On-Time,Low,48.316,-20.688,Transit proceeding normally,1511
+SHP1005,PRT003,SUP003,East China Sea - Pacific - LA Port,Ocean,2025-12-16,2026-01-17,Delayed,High,33.2,-70.26,Route Detour: Port congestion,5511
+SHP1006,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-26,2026-01-20,On-Time,Low,27.88,25.32,Transit proceeding normally,1732
+SHP1007,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-25,2026-01-19,On-Time,Low,28.268,15.752,Transit proceeding normally,2719
+SHP1008,PRT010,SUP010,Bangalore - Air - San Francisco,Air,2025-12-31,2026-01-08,Delayed,Medium,36.365,-112.31,Weather Delay: Severe seas,2971
+SHP1009,PRT010,SUP010,Bangalore - Air - San Francisco,Air,2025-12-20,2025-12-25,On-Time,Low,36.365,-112.31,Transit proceeding normally,5830
+SHP1010,PRT012,SUP012,Sao Paulo - Ocean - Miami Port,Ocean,2025-12-31,2026-01-25,On-Time,Low,-13.66,-53.3,Transit proceeding normally,1373
+SHP1011,PRT009,SUP009,South China Sea - Pacific - LA Port,Ocean,2025-12-23,2026-01-17,On-Time,Low,22.708,-10.296,Transit proceeding normally,7230
+SHP1012,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-16,2026-01-17,Delayed,High,31.76,-70.36,Route Detour: Port congestion,1807
+SHP1013,PRT006,SUP006,Prague - Air - Chicago O'Hare,Air,2025-12-18,2025-12-23,On-Time,Low,42.31,-82.795,Transit proceeding normally,7729
+SHP1014,PRT008,SUP008,Guadalajara - Rail - El Paso,Rail,2025-12-14,2025-12-19,On-Time,Low,31.145,-106.245,Transit proceeding normally,1077
+SHP1015,PRT003,SUP003,East China Sea - Pacific - LA Port,Ocean,2025-12-20,2026-01-14,On-Time,Low,32.8,-31.908,Transit proceeding normally,2687
+SHP1016,PRT008,SUP008,Guadalajara - Rail - El Paso,Rail,2025-12-18,2025-12-23,On-Time,Low,31.145,-106.245,Transit proceeding normally,3766
+SHP1017,PRT004,SUP004,Sea of Japan - Pacific - Seattle Port,Ocean,2025-12-19,2026-01-13,On-Time,Low,43.44,-39.804,Transit proceeding normally,1185
+SHP1018,PRT004,SUP004,Sea of Japan - Pacific - Seattle Port,Ocean,2026-01-03,2026-01-28,On-Time,Low,35.64,114.876,Transit proceeding normally,5281
+SHP1019,PRT010,SUP010,Bangalore - Air - San Francisco,Air,2025-12-20,2025-12-28,Delayed,Medium,36.365,-112.31,Weather Delay: Severe seas,7384
+SHP1020,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-31,2026-01-25,On-Time,Low,25.94,73.16,Transit proceeding normally,4833
+SHP1021,PRT009,SUP009,South China Sea - Pacific - LA Port,Ocean,2026-01-03,2026-01-28,On-Time,Low,12.632,88.616,Transit proceeding normally,4495
+SHP1022,PRT012,SUP012,Sao Paulo - Ocean - Miami Port,Ocean,2025-12-15,2026-01-09,On-Time,Low,17.828,-74.74,Transit proceeding normally,7383
+SHP1023,PRT010,SUP010,Bangalore - Air - San Francisco,Air,2025-12-28,2026-01-02,On-Time,Low,36.365,-112.31,Transit proceeding normally,2063
+SHP1024,PRT009,SUP009,South China Sea - Pacific - LA Port,Ocean,2025-12-19,2026-01-13,On-Time,Low,26.372,-46.264,Transit proceeding normally,4941
+SHP1025,PRT003,SUP003,East China Sea - Pacific - LA Port,Ocean,2025-12-24,2026-01-18,On-Time,Low,32.4,6.444,Transit proceeding normally,4974
+SHP1026,PRT005,SUP005,Rotterdam - Atlantic - NY Port,Ocean,2025-12-21,2026-01-15,On-Time,Low,45.18,-42.64,Transit proceeding normally,4665
+SHP1027,PRT012,SUP012,Sao Paulo - Ocean - Miami Port,Ocean,2025-12-29,2026-01-23,On-Time,Low,-9.724,-55.98,Transit proceeding normally,1057
+SHP1028,PRT006,SUP006,Prague - Air - Chicago O'Hare,Air,2025-12-17,2025-12-29,Delayed,High,42.31,-82.795,Route Detour: Port congestion,6519
+SHP1029,PRT008,SUP008,Guadalajara - Rail - El Paso,Rail,2025-12-18,2025-12-23,On-Time,Low,31.145,-106.245,Transit proceeding normally,4813
+SHP1030,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-14,2026-01-08,On-Time,Low,32.536,-89.496,Transit proceeding normally,2390
+SHP1031,PRT006,SUP006,Prague - Air - Chicago O'Hare,Air,2025-12-30,2026-01-04,On-Time,Low,42.31,-82.795,Transit proceeding normally,2590
+SHP1032,PRT005,SUP005,Rotterdam - Atlantic - NY Port,Ocean,2025-12-29,2026-01-23,On-Time,Low,48.764,-17.552,Transit proceeding normally,2525
+SHP1033,PRT003,SUP003,East China Sea - Pacific - LA Port,Ocean,2026-01-02,2026-01-27,On-Time,Low,31.5,92.736,Transit proceeding normally,5792
+SHP1034,PRT009,SUP009,South China Sea - Pacific - LA Port,Ocean,2025-12-23,2026-01-17,On-Time,Low,22.708,-10.296,Transit proceeding normally,5517
+SHP1035,PRT010,SUP010,Bangalore - Air - San Francisco,Air,2025-12-19,2025-12-24,On-Time,Low,36.365,-112.31,Transit proceeding normally,4263
+SHP1036,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-20,2026-01-14,On-Time,Low,30.208,-32.088,Transit proceeding normally,7560
+SHP1037,PRT008,SUP008,Guadalajara - Rail - El Paso,Rail,2025-12-15,2025-12-20,On-Time,Low,31.145,-106.245,Transit proceeding normally,4579
+SHP1038,PRT003,SUP003,East China Sea - Pacific - LA Port,Ocean,2025-12-23,2026-01-17,On-Time,Low,32.5,-3.144,Transit proceeding normally,5735
+SHP1039,PRT004,SUP004,Sea of Japan - Pacific - Seattle Port,Ocean,2026-01-02,2026-01-27,On-Time,Low,36.16,104.564,Transit proceeding normally,3636
+SHP1040,PRT003,SUP003,East China Sea - Pacific - LA Port,Ocean,2025-12-30,2026-01-24,On-Time,Low,31.8,63.972,Transit proceeding normally,3442
+SHP1041,PRT009,SUP009,South China Sea - Pacific - LA Port,Ocean,2025-12-19,2026-01-13,On-Time,Low,26.372,-46.264,Transit proceeding normally,1036
+SHP1042,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-23,2026-01-17,On-Time,Low,29.044,-3.384,Transit proceeding normally,2618
+SHP1043,PRT001,SUP001,Taiwan Strait - Pacific - LA Port,Ocean,2025-12-29,2026-01-23,On-Time,Low,26.716,54.024,Transit proceeding normally,7404
+SHP1044,PRT006,SUP006,Prague - Air - Chicago O'Hare,Air,2025-12-31,2026-01-05,On-Time,Low,42.31,-82.795,Transit proceeding normally,6757
+SHP1045,PRT012,SUP012,Sao Paulo - Ocean - Miami Port,Ocean,2025-12-30,2026-01-24,On-Time,Low,-11.692,-54.64,Transit proceeding normally,5734

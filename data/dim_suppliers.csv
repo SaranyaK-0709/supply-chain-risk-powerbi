@@ -1,0 +1,13 @@
+supplier_id,name,country,region,financial_score,reliability_rating,category,backup_supplier_id
+SUP001,TaiTech Semiconductor,Taiwan,APAC,3.2,0.92,Chips & Microcontrollers,SUP002
+SUP002,Seoul Microelectronics,South Korea,APAC,2.8,0.9,Chips & Microcontrollers,SUP001
+SUP003,Shenzhen Battery Corp,China,APAC,1.9,0.85,Power & Batteries,SUP004
+SUP004,Osaka Energy Cells,Japan,APAC,3.6,0.96,Power & Batteries,SUP003
+SUP005,Rhineland Precision Casting,Germany,EMEA,3.1,0.94,Chassis & Metals,SUP006
+SUP006,Pilsen Metalworks,Czech Republic,EMEA,2.5,0.88,Chassis & Metals,SUP005
+SUP007,Bay Area Optoelectronics,USA,AMER,4.1,0.97,Displays & Optics,SUP008
+SUP008,Guadalajara Glass Systems,Mexico,AMER,2.3,0.87,Displays & Optics,SUP007
+SUP009,Vietnam Circuit Boards,Vietnam,APAC,1.7,0.8,PCBs,SUP010
+SUP010,Bangalore Board Designs,India,APAC,2.6,0.89,PCBs,SUP009
+SUP011,Apex Packaging Solutions,USA,AMER,3.5,0.95,Packaging,SUP012
+SUP012,Sao Paulo Paper & Print,Brazil,AMER,1.6,0.76,Packaging,SUP011

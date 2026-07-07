@@ -1,0 +1,11 @@
+# Power BI temporary and lock files
+*.tmp
+*.pxt
+*.pbix.lck
+
+# Python cache & environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
